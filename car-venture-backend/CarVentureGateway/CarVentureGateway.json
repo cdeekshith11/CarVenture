@@ -1,0 +1,105 @@
+{
+  "Routes": [
+    // Account Services
+
+    //Account
+    {
+      "UpstreamPathTemplate": "/gateway/Account/{everything}",
+      "UpstreamHttpMethod": [ "Get", "Post" ],
+      "DownstreamPathTemplate": "/api/Account/{everything}",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 8010
+        }
+      ]
+
+    },
+
+    // User
+    {
+      "UpstreamPathTemplate": "/gateway/user/{everything}",
+      "UpstreamHttpMethod": [ "Get", "Put" ],
+      "DownstreamPathTemplate": "/api/User/{everything}",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 8010
+        }
+      ]
+
+    },
+    // Transaction Services
+    {
+      "UpstreamPathTemplate": "/gateway/transactions/{everything}",
+      "UpstreamHttpMethod": [ "Get", "Post", "Put" ],
+      "DownstreamPathTemplate": "/api/Transaction/{everything}",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 8020
+        }
+      ]
+    },
+
+    //Testdrive Services
+
+    {
+
+      "UpstreamPathTemplate": "/gateway/testdrive/{everything}",
+
+      "UpstreamHttpMethod": [ "Get", "Post", "Put", "Delete","Patch" ],
+
+      "DownstreamPathTemplate": "/api/Testdrive/{everything}",
+
+      "DownstreamScheme": "https",
+
+      "DownstreamHostAndPorts": [
+
+        {
+
+          "Host": "localhost",
+
+          "Port": 8030
+
+        }
+
+      ]
+
+    },
+
+
+    //Car Services
+
+    {
+      "UpstreamPathTemplate": "/gateway/cars/{everything}",
+      "UpstreamHttpMethod": [ "Get", "Post", "Put", "Delete" ],
+      "DownstreamPathTemplate": "/api/cars/{everything}",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 8040
+        }
+      ]
+    },
+
+    //Car Image services
+    {
+      "UpstreamPathTemplate": "/gateway/CarImage/{everything}",
+      "UpstreamHttpMethod": [ "Get", "Post", "Put", "Delete" ],
+      "DownstreamPathTemplate": "/api/CarImage/{everything}",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 8050
+        }
+      ]
+    }
+  ]
+
+}
